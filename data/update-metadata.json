@@ -15,21 +15,21 @@
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_daily_mlo.txt",
       "path": "data/co2/co2_daily_mlo.txt",
       "units": "ppm",
-      "retrieved_at": "2026-11-16T17:11:01+00:00",
+      "retrieved_at": "2026-12-02T04:43:26+00:00",
       "first_observation": "1974-05-19",
-      "latest_observation": "2026-11-15",
-      "observation_count": 16033,
-      "sha256": "0d09b972b68b5ac912fa9f2b8d9e57b7aff56acfd9bc04cea43caf5615f4372a"
+      "latest_observation": "2026-11-29",
+      "observation_count": 16043,
+      "sha256": "a73f28edcb59adc100cd36a0296b5f49b1958ae3a1c9e2937376339bc4d05f40"
     },
     "tsis": {
       "url": "https://lasp.colorado.edu/lisird/latis/dap/tsis_tsi_24hr.txt",
       "path": "data/solar/tsis_tsi_24hr.txt",
       "units": "W/m2 at 1 AU",
-      "retrieved_at": "2026-11-16T17:11:03+00:00",
+      "retrieved_at": "2026-12-02T04:43:27+00:00",
       "first_observation": "2018-01-11",
-      "latest_observation": "2026-11-11",
-      "observation_count": 2763,
-      "sha256": "7f0283d4342c9a7658037358d2b5eec83acc1a3a140c810741c33f69115f822e"
+      "latest_observation": "2026-11-27",
+      "observation_count": 2779,
+      "sha256": "ad507b030bcb6a79ac136295ec94b8259bf218b6162881f658f1f8682829dea0"
     },
     "colorado": {
       "url": "https://sealevel.colorado.edu/files/2026_rel2/gmsl_2026rel2_seasons_retained.txt",
