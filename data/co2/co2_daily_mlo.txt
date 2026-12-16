@@ -4,17 +4,18 @@
 # These data are made freely available to the public and the scientific
 # community in the belief that their wide dissemination will lead to
 # greater understanding and new scientific insights. To ensure that GML
-# receives fair credit for their work please include relevant citation
-# text in publications. We encourage users to contact the data providers,
-# who can provide detailed information about the measurements and
-# scientific insight.  In cases where the data are central to a
-# publication, coauthorship for data providers may be appropriate.
+# and partner labs (INSTAAR) receive fair credit for their work
+# please include relevant citation text in publications. We encourage
+# users to contact the data providers, who can provide detailed
+# information about the measurements and scientific insight.  In cases
+# where the data are central to a publication, coauthorship for data
+# providers may be appropriate.
 # 
 # 
 # 
 # Contact:  Xin Lan (xin.lan@noaa.gov)
 # 
-# File Creation: Tue Dec  1 05:00:46 2026
+# File Creation: Wed Dec 16 05:00:59 2026
 # 
 # 
 # --------------------------------------------------------------------
@@ -16075,3 +16076,18 @@
   2026  11  27  2026.9041    430.81
   2026  11  28  2026.9068    430.80
   2026  11  29  2026.9096    431.02
+  2026  12   1  2026.9151    430.98
+  2026  12   2  2026.9178    430.81
+  2026  12   3  2026.9205    430.63
+  2026  12   4  2026.9233    429.56
+  2026  12   5  2026.9260    431.89
+  2026  12   6  2026.9288    429.20
+  2026  12   7  2026.9315    429.39
+  2026  12   8  2026.9342    431.34
+  2026  12   9  2026.9370    430.85
+  2026  12  10  2026.9397    429.75
+  2026  12  11  2026.9425    429.64
+  2026  12  12  2026.9452    430.18
+  2026  12  13  2026.9479    430.04
+  2026  12  14  2026.9507    430.54
+  2026  12  15  2026.9534    430.52

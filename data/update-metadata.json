@@ -5,31 +5,31 @@
       "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.txt",
       "path": "data/temperature/GLB.Ts+dSST.txt",
       "units": "0.01 degrees Celsius relative to 1951-1980",
-      "retrieved_at": "2026-11-16T17:11:00+00:00",
+      "retrieved_at": "2026-12-16T18:08:17+00:00",
       "first_observation": "1880-01-01",
-      "latest_observation": "2026-10-01",
-      "observation_count": 1762,
-      "sha256": "a6708fd0bbcd83e054ed6079be684e231425e146cefcd7ab037cfdc00c71f5cc"
+      "latest_observation": "2026-11-01",
+      "observation_count": 1763,
+      "sha256": "5779a585a91cedb92076acb76ab0ebca6e18800eda0adcb5f4cfc3a3222ac44e"
     },
     "noaa-co2": {
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_daily_mlo.txt",
       "path": "data/co2/co2_daily_mlo.txt",
       "units": "ppm",
-      "retrieved_at": "2026-12-02T04:43:26+00:00",
+      "retrieved_at": "2026-12-16T18:08:18+00:00",
       "first_observation": "1974-05-19",
-      "latest_observation": "2026-11-29",
-      "observation_count": 16043,
-      "sha256": "a73f28edcb59adc100cd36a0296b5f49b1958ae3a1c9e2937376339bc4d05f40"
+      "latest_observation": "2026-12-15",
+      "observation_count": 16058,
+      "sha256": "0117c8151107268c8e2a3f0d15604c046de182190db99b385b57e01bf44bd122"
     },
     "tsis": {
       "url": "https://lasp.colorado.edu/lisird/latis/dap/tsis_tsi_24hr.txt",
       "path": "data/solar/tsis_tsi_24hr.txt",
       "units": "W/m2 at 1 AU",
-      "retrieved_at": "2026-12-02T04:43:27+00:00",
+      "retrieved_at": "2026-12-16T18:08:19+00:00",
       "first_observation": "2018-01-11",
-      "latest_observation": "2026-11-27",
-      "observation_count": 2779,
-      "sha256": "ad507b030bcb6a79ac136295ec94b8259bf218b6162881f658f1f8682829dea0"
+      "latest_observation": "2026-12-11",
+      "observation_count": 2788,
+      "sha256": "2ef6244341b9400280c792d19c603bed9336236a64c590be3051afef9d48e46b"
     },
     "colorado": {
       "url": "https://sealevel.colorado.edu/files/2026_rel2/gmsl_2026rel2_seasons_retained.txt",
